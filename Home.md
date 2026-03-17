@@ -1,8 +1,9 @@
 # Pioneex Accessx 
 ### AccessX is an end-to-end accessibility testing platform combining AI-powered automation, guided manual testing, and compliance-ready reporting to ensure complete accessibility coverage across real user journeys, forms, and authenticated pages.
 
-Accessible websites not only expand your reach to a larger portion of the population, but are also a legal requirement in many countries. For example see: [https://pioneex.com/](https://pioneex.com/) 
-Read about [Web Accessibility Compliance in Australia](https://www.linkedin.com/pulse/web-accessibility-compliance-australia-pioneexai-mr9dc?trackingId=u8HsaWOIdMKpq1IVQFwE%2Fg%3D%3D) and similar regulations are there for USA and most of the countries. This tool helps in achieving compliance.
+Accessible websites not only expand your reach to a larger portion of the population, but are also a legal requirement in many countries. For example 
+read about [Web Accessibility Compliance in Australia](https://www.linkedin.com/pulse/web-accessibility-compliance-australia-pioneexai-mr9dc?trackingId=u8HsaWOIdMKpq1IVQFwE%2Fg%3D%3D) and similar regulations are there for USA and most of the countries. This tool helps in achieving compliance.
+Learn more about accessx at: www.pioneex.com
 
 Get your website evaluated with complete compliance reports. Choose option to Engage us or Do It Yourself using AccessX, a best-in class tool.
 
