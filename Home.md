@@ -14,7 +14,7 @@ or
 
 
 ## OPTION-2 : Do it yourself (DIY)
-Best in class 
+### Evaluate and generate compliance reports for your website yourself using AccessX, experience the excellence. Need any support? Reach us at: accessx@pioneex.com
 ## Getting Started
 ### Install
 1. Download [pioneex-accessx-windows-0.0.1.zip](https://github.com/pioneex-accessx/pioneex-accessx-windows/releases/download/0.0.1/pioneex-accessx-windows-0.0.1.zip) (for windows) [pioneex-accessx-macOS-0.0.1.zip](https://github.com/pioneex-accessx/pioneex-accessx-windows/releases/download/0.0.1/pioneex-accessx-macOS-0.0.1.zip) (for macOS), (Linux version to be available soon) from this page.
