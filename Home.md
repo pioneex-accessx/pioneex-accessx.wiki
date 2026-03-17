@@ -1,7 +1,20 @@
-# Pioneex Accessx - web accessibility testing and auditing tool
-Easily test your website and get the executive dashboard and generate VPAT report. For more details see: [https://pioneex.com/](https://pioneex.com/) 
+# Pioneex Accessx 
+### AccessX is an end-to-end accessibility testing platform combining AI-powered automation, guided manual testing, and compliance-ready reporting to ensure complete accessibility coverage across real user journeys, forms, and authenticated pages.
+
+Accessibility requirements not just increase reach of your website to a major portion of population, but it is also a mandatory requirements in most of the countries.  For example see: [https://pioneex.com/](https://pioneex.com/) 
 Read about [Web Accessibility Compliance in Australia](https://www.linkedin.com/pulse/web-accessibility-compliance-australia-pioneexai-mr9dc?trackingId=u8HsaWOIdMKpq1IVQFwE%2Fg%3D%3D) and similar regulations are there for USA and most of the countries. This tool helps in achieving compliance.
 
+Get your website evaluated with complete compliance reports. Engage us or Do It Yourself using AccessX, a best-in class tool.
+
+## OPTION-1: Engage us, request for FREE Pilot testing 
+### No installation, get site evaluation done with comprehensive and compliance reports.
+* Just request using form at: [https://pioneex.com/](https://pioneex.com/accessx.php)
+or
+* Email us at: accessx@pioneex.com
+
+
+## OPTION-2 : Do it yourself (DIY)
+Best in class 
 ## Getting Started
 ### Install
 1. Download [pioneex-accessx-windows-0.0.1.zip](https://github.com/pioneex-accessx/pioneex-accessx-windows/releases/download/0.0.1/pioneex-accessx-windows-0.0.1.zip) (for windows) [pioneex-accessx-macOS-0.0.1.zip](https://github.com/pioneex-accessx/pioneex-accessx-windows/releases/download/0.0.1/pioneex-accessx-macOS-0.0.1.zip) (for macOS), (Linux version to be available soon) from this page.
